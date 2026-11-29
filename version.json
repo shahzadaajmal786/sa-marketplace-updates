@@ -1,8 +1,8 @@
 {
  "mandatory": false,
- "notes": "Ye v2.9.5 sirf Category wala fix hai. Pichle kai runs me har listing par 'Category Tools list mein nahi mili' aata tha, halanke dropdown khula hota tha aur Tools saamne khara hota tha — wajah ye thi ke tool category ko sirf ek purane tareeqe se dhoondta tha jo Facebook ke is menu par aksar match hi nahi hota. Ab category do tareeqon se dhoondi jati hai: pehle purana tareeqa, aur wo na mile to ek nayi mazboot talaash jo khule hue menu ke andar asal option ko pehchan kar click karti hai — option kisi group (jaise Home & garden) ke neeche chupa ho to group khol kar bhi laga deti hai. Kamyabi par ab log me '✓ Category lag gayi' wali line bhi aayegi, taake aap ko saboot mile ke category asal me lag gayi hai. Baqi sab kuch bilkul v2.9.4 jaisa hi hai — publish flow, drafts scan, Delete wale systems, Top Locations, buttons, sab waisa hi, kuch nahi badla. Setup dobara lagane ki zaroorat nahi — ye update tool ke andar se khud aayega.",
+ "notes": "Ye v2.9.7 Category wala gehra fix hai: category list khulti hai to 'Tools' sab se upar hota hai — ab bot menu khulte hi wahi pehla option pakar kar click karega, aur agar category phir bhi na lage to log me menu ke andar ki asal list bhi likhi aayegi taake wajah saaf nazar aye. Isi update me pichla v2.9.6 wala fix bhi shamil hai — update wale box ke buttons baray aur saaf kar diye gaye hain. Baqi sab kuch waisa hi hai — publish flow, Delete wale systems, scan, Top Locations, kuch nahi badla. Setup dobara lagane ki zaroorat nahi — ye update tool ke andar se khud aayega.",
  "setup_url": "https://raw.githubusercontent.com/shahzadaajmal786/sa-marketplace-updates/main/SA-Marketplace-Pro-v2.9-Setup.exe",
- "sha256": "c31678e2cc7c551819cc6533cf4f0fffa33158cd7b7941f08a3b218713cf9c9f",
- "update_url": "https://raw.githubusercontent.com/shahzadaajmal786/sa-marketplace-updates/main/sa-update-v2.9.5.zip",
- "version": "2.9.5"
+ "sha256": "35ff929f8de7d6555abc0a66ac174ac50982e7bd04d85e8e6721626e48f7621f",
+ "update_url": "https://raw.githubusercontent.com/shahzadaajmal786/sa-marketplace-updates/main/sa-update-v2.9.7.zip",
+ "version": "2.9.7"
 }
